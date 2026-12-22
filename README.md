@@ -1,16 +1,21 @@
-## Hi there 👋
+# Mohammed Souilah
 
-<!--
-**souilah-MOHA/souilah-MOHA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en 2e année de classes préparatoires TSI (Technologie et Sciences Industrielles). Originaire de Taourirt, j'étudie à Oujda, au Maroc.
 
-Here are some ideas to get you started:
+Je m'intéresse à l'automatique, aux systèmes embarqués et à l'intelligence artificielle.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Compétences
+
+Langages et outils : Python, Arduino, Proteus, Scilab Xcos
+
+Clubs : Club AI, Sys Robot (robotique et Arduino), AGORA (designer graphique)
+
+Hackathon : MIATHON 03, Université Mohammed Premier, équipe AGRO-AXIS
+
+Langues : arabe (natif), français B1, anglais A2 (en progression)
+
+## Projets
+
+simulation-asservissement : asservissement de vitesse d'un moteur (correcteurs P et PI) en Python
+
+outils-prepa : scripts Node.js pour organiser mes annales de concours
