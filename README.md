@@ -17,3 +17,7 @@ Je m'intéresse à l'automatique, aux systèmes embarqués et à l'intelligence 
 - [python-projets](https://github.com/souilah-MOHA/python-projets) : calculatrice, moyenne, loi d'Ohm, jeu
 - [simulation-asservissement](https://github.com/souilah-MOHA/simulation-asservissement) : correcteurs P et PI en Python
 - [outils-prepa](https://github.com/souilah-MOHA/outils-prepa) : scripts Node.js pour ranger mes annales
+
+## Certificats
+
+[Mon plan de certificats](CERTIFICATS.md)
