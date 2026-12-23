@@ -24,6 +24,15 @@ Ma sélection pour apprendre l'automatique, Arduino, Python et la CAO sans payer
 | [Kaggle Learn](https://www.kaggle.com/learn) | Cours courts : Python, données, apprentissage automatique |
 | [GitHub Student Developer Pack](https://education.github.com/pack) | Outils offerts aux étudiants (GitHub vérifie le statut) |
 
+## Projets d'ingénieurs à découvrir sur GitHub
+
+| Projet | À quoi il sert |
+|---|---|
+| [BetterSPICE](https://github.com/arwidcool/BetterSPICE) | Simuler un circuit pendant qu'on le dessine |
+| [step.parts](https://github.com/earthtojake/step.parts) | Trouver des pièces STEP pour un projet de CAO |
+| [motulator](https://github.com/Aalto-Electric-Drives/motulator) | Simuler des moteurs et leurs commandes en Python |
+| [EngineeringPaper.xyz](https://github.com/mgreminger/EngineeringPaper.xyz) | Écrire et partager des calculs d'ingénieur |
+
 ## Anglais
 
 | Ressource | À quoi elle sert |
