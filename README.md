@@ -23,6 +23,15 @@ Je m'intéresse à l'automatique, aux systèmes embarqués et à l'intelligence 
 - [Bouclier numérique](https://souilah-moha.github.io/bouclier-numerique/) : vérifier un lien, un mot de passe ou un fichier ([code](https://github.com/souilah-MOHA/bouclier-numerique))
 - [Simulateur d'arrosage](https://souilah-moha.github.io/simulateur-arrosage/) : comparer un capteur et une minuterie ([code](https://github.com/souilah-MOHA/simulateur-arrosage))
 
+## Extensions Chrome
+
+[Voir et télécharger](https://souilah-moha.github.io/extensions-chrome/) ([code](https://github.com/souilah-MOHA/extensions-chrome))
+
+- **Parle et Clique** : commander Chrome avec la voix, en français, anglais et darija
+- **Vidéo Cours** : vitesse, boucle, captures et notes pour les vidéos
+- **Onglets Rangés** : trouver, grouper et garder ses onglets
+- **Focus Révision** : minuteur qui bloque les sites distrayants
+
 ## Projets
 
 - [skill-atelier](https://github.com/souilah-MOHA/skill-atelier) : une skill Claude pour le design, le montage, le code et la recherche
