@@ -27,10 +27,11 @@ Je m'intéresse à l'automatique, aux systèmes embarqués et à l'intelligence 
 
 [Voir et télécharger](https://souilah-moha.github.io/extensions-chrome/) ([code](https://github.com/souilah-MOHA/extensions-chrome))
 
+- **Coup de Pouce** : un indice pour un exercice en PDF, sans voir la solution
+- **Pont IA** : une question pour quatre IA, comparaison et export en PDF
+- **YouTube Études** : garder les cours, cacher les Shorts et les suggestions
 - **Parle et Clique** : commander Chrome avec la voix, en français, anglais et darija
-- **Vidéo Cours** : vitesse, boucle, captures et notes pour les vidéos
-- **Onglets Rangés** : trouver, grouper et garder ses onglets
-- **Focus Révision** : minuteur qui bloque les sites distrayants
+- **Et sept autres** : notes de vidéo, playlists, onglets, pages gardées, lecture à voix haute, minuteur, temps passé
 
 ## Projets
 
